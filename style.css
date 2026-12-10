@@ -1,0 +1,38 @@
+body
+{
+    background-color: blue;
+}
+
+.container {
+      color: white; 
+      text-align: center;
+    background-image:linear-gradient(to left,purple,coral); } 
+h2{
+    color: rgb(247, 90, 0);
+    
+}
+P{
+    color: white;
+}
+.fun{
+    background-color:darkblue;
+
+}
+.star{
+    width:60px;
+    height:60px;
+    background-color:yellow;
+    border-radius:50%;
+animation: spin 10s alternate infinite;
+}
+@keyframes spin
+{from
+    {background-color:yellow;}
+to
+    {background-color:white;}
+}
+.footertext{
+    color:coral;
+    text-align: center;
+}
+
